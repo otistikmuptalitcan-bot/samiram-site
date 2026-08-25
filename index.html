@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SAMİRAM 🩷</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+    font-family:Arial,sans-serif;
+    color:white;
+    text-align:center;
+    background:linear-gradient(135deg,#ff4f9a,#ff9ed2,#9b5de5);
+    overflow-x:hidden;
+}
+
+.container{
+    width:92%;
+    max-width:550px;
+    margin:auto;
+    padding:25px 0 50px;
+}
+
+.card{
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.3);
+    border-radius:30px;
+    padding:25px;
+    margin:20px 0;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.heart{
+    font-size:80px;
+    animation:kalp 1s infinite;
+}
+
+@keyframes kalp{
+    50%{
+        transform:scale(1.2);
+    }
+}
+
+h1{
+    font-size:44px;
+    margin:5px;
+    text-shadow:0 4px 15px rgba(0,0,0,.3);
+}
+
+h2{
+    font-size:25px;
+}
+
+p{
+    font-size:17px;
+    line-height:1.7;
+}
+
+button{
+    border:0;
+    border-radius:30px;
+    padding:15px 25px;
+    margin-top:15px;
+    background:white;
+    color:#ed4b98;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:active{
+    transform:scale(.94);
+}
+
+#surprise{
+    display:none;
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.photos{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+}
+
+.photos img{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+    border-radius:20px;
+    border:2px solid rgba(255,255,255,.5);
+}
+
+audio{
+    width:100%;
+    margin-top:10px;
+}
+
+.love{
+    background:rgba(255,255,255,.13);
+    padding:8px;
+    margin:5px 0;
+    border-radius:15px;
+}
+
+.floating{
+    position:fixed;
+    bottom:-40px;
+    pointer-events:none;
+    animation:uc 6s linear forwards;
+}
+
+@keyframes uc{
+    0%{
+        opacity:1;
+        transform:translateY(0) rotate(0);
+    }
+
+    100%{
+        opacity:0;
+        transform:translateY(-110vh) rotate(360deg);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="heart">🩷</div>
+
+        <h1>SAMİRAM</h1>
+
+        <p>
+            Bu site sadece sana özel... 🥹❤️
+        </p>
+
+        <p>
+            Seni çok seviyorum.<br>
+            Bazen sana olan sevgimi anlatmaya
+            kelimeler yetmiyor.
+        </p>
+
+        <p>
+            İyi ki varsın.<br>
+            İyi ki hayatımdasın.<br>
+            Seni her geçen gün daha çok seviyorum. 🩷
+        </p>
+
+        <button onclick="surprise()">
+            💖 Sürprize Dokun
+        </button>
+
+        <div id="surprise">
+            ❤️ SENİ ÇOK SEVİYORUM SAMİRAM ❤️
+            <br><br>
+            Sonsuza kadar kalbimdesin. 🥹🩷
+        </div>
+
+    </div>
+
+
+    <div class="card">
+
+        <h2>📸 Anılarımız</h2>
+
+        <div class="photos">
+
+            <img src="fotograflar/1.jpg">
+
+            <img src="fotograflar/2.jpg">
+
+        </div>
+
+        <p>
+            Her fotoğrafta ayrı bir güzel anımız var. 🩷
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h2>🎵 Sana Özel Şarkı</h2>
+
+        <audio controls>
+            <source src="muzik.mp4" type="video/mp4">
+        </audio>
+
+        <p>
+            Bu şarkı sana özel SAMİRAM 🩷
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h2>💌 Sana 100 Kez Söylemek İstediğim</h2>
+
+        <div id="loveList"></div>
+
+    </div>
+
+
+    <div class="card">
+
+        <h2>❤️ Son Bir Şey...</h2>
+
+        <p>
+            Ne olursa olsun seni çok seviyorum.
+            Sen benim için çok değerlisin.
+            İyi ki seni tanımışım.
+        </p>
+
+        <div style="font-size:50px;">
+            🩷🥹❤️
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+const mesajlar = [
+"Seni çok seviyorum ❤️",
+"İyi ki varsın 🩷",
+"Sen benim en güzel şansımsın 🥹",
+"Kalbim sana ait ❤️",
+"Sen benim mutluluğumsun 🩷",
+"Seni her geçen gün daha çok seviyorum ❤️",
+"İyi ki seni tanımışım 🥰",
+"Sen benim için çok özelsin 🩷",
+"Seni asla unutmayacağım ❤️",
+"Sen benim dünyamsın 🌍❤️"
+];
+
+let liste = "";
+
+for(let i = 1; i <= 100; i++){
+
+    let mesaj = mesajlar[(i-1) % mesajlar.length];
+
+    liste += `
+        <div class="love">
+            ${i}. ${mesaj}
+        </div>
+    `;
+}
+
+document.getElementById("loveList").innerHTML = liste;
+
+
+function surprise(){
+
+    document.getElementById("surprise").style.display = "block";
+
+    for(let i=0;i<40;i++){
+
+        setTimeout(createHeart,i*80);
+
+    }
+}
+
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating";
+
+    const hearts = [
+        "❤️",
+        "🩷",
+        "💖",
+        "💕",
+        "💗",
+        "💓"
+    ];
+
+    heart.innerHTML =
+        hearts[Math.floor(Math.random()*hearts.length)];
+
+    heart.style.left =
+        Math.random()*100 + "vw";
+
+    heart.style.fontSize =
+        (20 + Math.random()*30) + "px";
+
+    heart.style.animationDuration =
+        (4 + Math.random()*4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+}
+
+
+setInterval(createHeart,900);
+
+</script>
+
+</body>
+</html>

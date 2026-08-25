@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAMİRAM 🩷</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffb6d9, #ff4f9a, #8f2cff);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 35px 18px;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 10px 0;
+    text-shadow: 0 0 20px #fff;
+}
+
+.subtitle {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.heart {
+    font-size: 70px;
+    animation: kalp 1.2s infinite;
+}
+
+@keyframes kalp {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+}
+
+.photos {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.photo {
+    width: 92%;
+    max-width: 430px;
+    border-radius: 25px;
+    border: 4px solid white;
+    box-shadow: 0 0 30px rgba(255,255,255,.7);
+}
+
+.message {
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 25px;
+    background: rgba(255,255,255,.18);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+audio {
+    width: 90%;
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heart">🩷</div>
+
+    <h1>SAMİRAM 🩷</h1>
+
+    <div class="subtitle">
+        Benim diğer yarım... ❤️
+    </div>
+
+    <audio controls loop>
+        <source src="diger-yarim.mp3" type="audio/mpeg">
+        Tarayıcın müzik oynatmayı desteklemiyor.
+    </audio>
+
+    <div class="photos">
+        <img src="foto1.webp" class="photo">
+        <img src="foto2.webp" class="photo">
+    </div>
+
+    <div class="message">
+        <h2>Sana söylemek istediğim bir şey var... 🥺🩷</h2>
+
+        <p>
+        Bazen kelimeler yetmiyor ama yine de söylemek istiyorum...
+        Sen benim için sadece biri değilsin.
+        Sen benim diğer yarımsın. ❤️
+        </p>
+
+        <p>
+        Ne kadar kızsak, ne kadar uzaklaşsak bile
+        kalbimdeki yerin hiç değişmiyor.
+        </p>
+
+        <p>
+        İyi ki varsın SAMİRAM. 🩷
+        </p>
+
+        <p>
+        Seni çok seviyorum. ❤️
+        </p>
+    </div>
+
+    <div class="footer">
+        ♡ Sonsuza kadar kalbimin en güzel yerinde ♡
+    </div>
+
+</div>
+
+</body>
+</html>
